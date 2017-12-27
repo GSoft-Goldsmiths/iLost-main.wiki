@@ -1,3 +1,5 @@
+> we can use this space for notes on Backend development, collaborations, informal stuff, project management etc...
+
 ### [Parts list](https://github.com/linuk/GSoft/blob/master/documents/parts-list.md)
 * will purchase items on part lists on January 8 2018. Currently, there is supply problems.
 
