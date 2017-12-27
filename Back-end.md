@@ -5,7 +5,7 @@
 
 ***
 ### [Hologram tutorials](https://hologram.io/docs/)
-
+* refer to this when setting up the Hologram nova
 
 ***
 
