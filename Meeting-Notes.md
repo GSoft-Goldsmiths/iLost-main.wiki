@@ -1,0 +1,95 @@
+### Supervised Meeting - 7/12/2017
+
+* Walked through the proposal requirements.
+* Tim suggested us to 
+	* Build a wood made tracker as a physical usage prototype to test the usage of our tracker. 
+	* Add extreme tests in the evalutaion section
+
+### Lab Meeting - 5/12/17 
+
+* Have asked hatchlab about purchasing hologram.
+* Need to buy hologram on our own.
+* Discuss what to do during the Christmas break on 12/12.
+
+### Supervised Meeting - 30/11/2017
+
+* Grilled over the technical diagrams.
+* We need to catch up on hours.
+* Tim likes our project.
+
+### Supervised Meeting - 24/11/2017
+
+* Tim said: "Where are the prototypes???" 
+* The meeting time has now changed to Thursday 12:00.
+* Suggestion: 
+	* Separate the process diagram into different part to fit them in the proposal.
+
+### Lab Meeting - 21/11/2017
+
+* How to integrate Skyhoot:  @hussein159 works on that.
+* Platform: Android
+* Functional Prototype: @hussein159 works on that.
+* To put data privacy issue in proposal while using the skyhook or any cloud service.
+
+### Supervised Meeting - 17/11/2017
+
+* Updated progress tracking form with milestone / tasks.
+* People who commit more will have more marks, please record your effort on the progress tracking form and proactively pick the tasks if you need more marks.
+* Changing time of the meeting may be quite difficult.
+* Tim suggested to host another meeting time during the week apart from the lab.
+
+### Supervised Meeting - 03/11/2017
+
+* What we've done:
+	* Meeting with Pete.
+	* Hardware research.
+	* About to attend the hatch lab induction.
+
+* What we have not done:
+	* Improve the previous report.
+	* Estimote testing report.
+
+### Meeting with Pete - 31/10/2017
+
+* To discuss: 
+	* Anyway to improve on our idea?
+	* Any suggestion on the hardware?
+	* How to compete with competing products?
+
+
+### Supervised Meeting - 27/10/2017
+
+* Try to build a prototype before next meeting.
+* Search what's the techniques the existing products use.
+* Search what can we use to provide the service.
+* Because of age-related memory loss, the elders or middle age people could be our target customers.
+
+
+### Supervised Meeting - 20/10/2017
+
+* Progress suggestions
+	* Before next week: potential user (Draft personas?)
+	* Setup a questionnaire to ask who are our users? 
+
+* Preparing for next time:
+	* Bring the lab doc / track form (hard copy of the progress sheet).
+	* Sketch Functional Architecture 
+	* Make sure the requirements are met before next week.
+	* Use case senario.
+	* Completed resource form.
+	* Do the questionnaire in: 
+	  * Cafeteria
+	  * Costa
+	  * Family
+	* Think about project names?
+
+
+### Extra Meeting - 19/10/2017
+
+* Topic decided: **Lost item tracker**
+* Product name
+	* findME
+	* BlueJ
+	* locate.
+	* Lost.
+	* LocationRanger
