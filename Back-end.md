@@ -1,0 +1,13 @@
+### [Parts list](https://github.com/linuk/GSoft/blob/master/documents/parts-list.md)
+* will purchase items on part lists on January 8 2018. Currently, there is supply problems.
+
+***
+### [Hologram tutorials](https://hologram.io/docs/)
+
+
+***
+
+### [Hologram CLI](https://hologram.io/docs/reference/cloud/hologram-cli/)
+* were going to use the CLI(Command Line Interface) instead of the python SDK, as its more simpler. CLI basically gives you all the simplified access to the python SDK, so its all we need
+
+***
