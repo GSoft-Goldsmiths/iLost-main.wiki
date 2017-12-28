@@ -15,3 +15,6 @@
 ***
 ### [Hologram Nova Datasheet](https://hologram.io/docs/reference/nova/datasheet/)
 * all the technical hardware information about the Hologram Nova cellular modem
+
+***
+
