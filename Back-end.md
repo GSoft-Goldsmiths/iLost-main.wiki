@@ -13,3 +13,5 @@
 * were going to use the CLI(Command Line Interface) instead of the python SDK, as its more simpler. CLI basically gives you all the simplified access to the python SDK, so its all we need
 
 ***
+### [Hologram Nova Datasheet](https://hologram.io/docs/reference/nova/datasheet/)
+* all the technical hardware information about the Hologram Nova cellular modem
