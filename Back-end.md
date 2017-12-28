@@ -17,4 +17,7 @@
 * all the technical hardware information about the Hologram Nova cellular modem
 
 ***
+### [Official Raspberry pi Documentation](https://github.com/raspberrypi/documentation)
 
+
+***
