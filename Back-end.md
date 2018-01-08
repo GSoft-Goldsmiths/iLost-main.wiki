@@ -4,6 +4,10 @@
 * UPDATE: I have purchased all the items needed. hologram nova is being shipped from america, (express shipping) so we should get our hologram nova soon enough. I already ordered the raspberry pi.
 
 ***
+### [Hologram dashboard](https://dashboard.hologram.io/)
+* already have account ready, waiting for hologram nova. dashboard is very important.
+***
+
 ### [Hologram tutorials](https://hologram.io/docs/)
 * refer to this when setting up the Hologram nova
 
