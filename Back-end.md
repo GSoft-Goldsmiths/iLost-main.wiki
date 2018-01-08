@@ -1,7 +1,7 @@
 > we can use this space for notes on Backend development, collaborations, informal stuff, project management etc...
 
 ### [Parts list](https://github.com/linuk/GSoft/blob/master/documents/parts-list.md)
-* will purchase items on part lists on January 8 2018. Currently, there is supply problems.
+* UPDATE: I have purchased all the items needed. hologram nova is being shipped from america, (express shipping) so we should get our hologram nova soon enough. I already ordered the raspberry pi.
 
 ***
 ### [Hologram tutorials](https://hologram.io/docs/)
