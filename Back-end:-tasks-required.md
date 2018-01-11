@@ -13,3 +13,5 @@
 * i looked into Bluetooth (BLE) proximity detection with mobile phones to raspberry pi, we don't want the user to have Bluetooth on all the time (that will cost a lot of battery life both for the tracker and the mobile phone) and pairing both the tracker and the mobile phone makes our product frustrating for users- pairing is not a good idea.
 
 * for some reason Bluetooth is actually harder to implement with mobile phones (seems easier in concept) , it probably explains why so many Bluetooth products that work with phones have problems
+
+* we want the tracker to do the hard work of tracking, the user does not want their power drained (we can't have the user constantly scanning for the tracker )
