@@ -15,3 +15,5 @@
 * for some reason Bluetooth is actually harder to implement with mobile phones (seems easier in concept) , it probably explains why so many Bluetooth products that work with phones have problems
 
 * we want the tracker to do the hard work of tracking, the user does not want their power drained (we can't have the user constantly scanning for the tracker )
+
+*[why cellular is the right track and more advanced than might seem](https://hologram.io/iot-connectivity-is-taking-a-huge-leap-heres-what-developers-need-to-know/)
