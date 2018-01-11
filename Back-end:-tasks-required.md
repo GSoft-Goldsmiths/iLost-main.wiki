@@ -2,6 +2,14 @@
 
 * front-end needs api (a way of interacting) for the the hologram nova 
 
-* we need to know how the raspberry pi Bluetooth module can communicate with the phone
+* before moving onto to getting the short range function working on the tracker, we need to run tests to see how accurate cellular is indoors. 
 
-* run trials with our hologram dashboard
+* can we store the last cellular location of the tracker and compare this with the current cellular location of the tracker , (at a certain distance away) thereby eliminating the need for Bluetooth ? (really unique if it works)
+
+* simple subtraction is all that would be needed [old location - new location = distance apart]
+
+* if it turns out cellular is more accurate (more users use the 4G band rather than 3G band we are using) than we can solely use that (max battery life - even smaller size in manufacturing & less cost)
+
+* i looked into Bluetooth (BLE) proximity detection with mobile phones to raspberry pi, we don't want the user to have Bluetooth on all the time (that will cost a lot of battery life both for the tracker and the mobile phone) and pairing both the tracker and the mobile phone makes our project not unique and pointless.
+
+* for some reason bluetooth is actually harder to implement with mobile phones, it probably explains why so many bluetooth products that work with phones have problems
