@@ -1,7 +1,7 @@
 > we can use this space for notes on Backend development, collaborations, informal stuff, project management etc...
 
 ### [Parts list](https://github.com/linuk/GSoft/blob/master/documents/parts-list.md)
-* UPDATE: I have purchased all the items needed. hologram nova is being shipped from america, (express shipping) so we should get our hologram nova soon enough. I already ordered the raspberry pi.
+* UPDATE: I have the raspberry pi now, just need the hologram nova, which should be delivered around jan 15
 
 ***
 ### [Hologram dashboard](https://dashboard.hologram.io/)
