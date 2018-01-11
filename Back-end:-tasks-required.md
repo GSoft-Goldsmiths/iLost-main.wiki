@@ -16,4 +16,4 @@
 
 * we want the tracker to do the hard work of tracking, the user does not want their power drained (we can't have the user constantly scanning for the tracker )
 
-*[why cellular is the right track and more advanced than might seem](https://hologram.io/iot-connectivity-is-taking-a-huge-leap-heres-what-developers-need-to-know/)
+* [why cellular is the right track and more advanced than might seem](https://hologram.io/iot-connectivity-is-taking-a-huge-leap-heres-what-developers-need-to-know/)
