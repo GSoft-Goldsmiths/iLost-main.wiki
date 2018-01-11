@@ -8,13 +8,13 @@ Welcome to the GSoft wiki!
 * [Progress Gantt Tasks](https://docs.google.com/spreadsheets/d/1bZfWHOaO0iySMuEhmCY6ehWJjtPB41waFdp_cGLxu9o/edit#gid=622894953)
 
 
-### Project stage roadmap:
+## Project stage roadmap:
 
 * we first have to specialise on small use cases, we have decided due to the prototype size its best we focus on baggage (woman's handbag, your bag, airline baggage)
 
 * this will provide poof of concept that it works, this is what we can realistically do by the end of the project. In reality, this would enter the market targeting as a losing your baggage/bag use case.
 
-- beyond software projects ...
+#### beyond software projects ...
 
 * as our tracker sells and proves itself with lost baggage/bags etc... funds from sales as well as investors would allow us to hire electrical or manufacturing engineers to reduce the size of the tracker. (size, is now crucial for products, markets demand small and thin sized products)
 
