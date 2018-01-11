@@ -10,6 +10,6 @@
 
 * if it turns out cellular is more accurate (more users use the 4G band rather than 3G band we are using) than we can solely use that (max battery life - even smaller size in manufacturing & less cost)
 
-* i looked into Bluetooth (BLE) proximity detection with mobile phones to raspberry pi, we don't want the user to have Bluetooth on all the time (that will cost a lot of battery life both for the tracker and the mobile phone) and pairing both the tracker and the mobile phone makes our project not unique and pointless.
+* i looked into Bluetooth (BLE) proximity detection with mobile phones to raspberry pi, we don't want the user to have Bluetooth on all the time (that will cost a lot of battery life both for the tracker and the mobile phone) and pairing both the tracker and the mobile phone makes our product frustrating for users- pairing is not a good idea.
 
-* for some reason bluetooth is actually harder to implement with mobile phones, it probably explains why so many bluetooth products that work with phones have problems
+* for some reason Bluetooth is actually harder to implement with mobile phones (seems easier in concept) , it probably explains why so many Bluetooth products that work with phones have problems
