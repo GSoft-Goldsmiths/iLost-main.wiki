@@ -1,6 +1,4 @@
-# iLost APIs
-
-# Hologram API key
+## Hologram API key
 
 * personal org id: 11069
 * api key: 4Jna5bmnzJSU45M7yAUCY1NTYfNbaz
