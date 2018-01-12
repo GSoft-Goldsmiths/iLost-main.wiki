@@ -1,7 +1,7 @@
 > we can use this space for notes on Backend development, collaborations, informal stuff, project management etc...
 
 ### [Parts list](https://github.com/linuk/GSoft/blob/master/documents/parts-list.md)
-* UPDATE: I have the raspberry pi now, just need the hologram nova, which should be delivered around jan 15
+* UPDATE: we have the parts for now
 
 ***
 ### [Hologram dashboard](https://dashboard.hologram.io/)
@@ -25,3 +25,4 @@
 
 
 ***
+### [a similar project that worked](https://www.hackster.io/Abysmal/find-my-bike-082ebb)
