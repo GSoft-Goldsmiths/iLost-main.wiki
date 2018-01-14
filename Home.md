@@ -1,8 +1,8 @@
 Welcome to the GSoft wiki!
 
-> Use this place instead of trello.
+> **Use this place instead of trello.**
 
-> please make sure to fill in your progress regularly 
+> **please make sure to fill in your progress regularly **
 
 **Group Supervisor meeting: every Friday 14:00-15:00 , starting from 19/01/18**
 
