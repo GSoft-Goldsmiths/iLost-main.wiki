@@ -1,5 +1,10 @@
 > we can use this space for notes on Backend development, collaborations, informal stuff, project management etc...
 
+# [Back-end repo](https://github.com/Hussein-Ben/iLost-Back-end-Alpha-stage)
+* We do all our alpha back-end work here. Once work is at an acceptable standard it can then be pushed to the main GSoft repo.
+
+***
+
 ### [Parts list](https://github.com/linuk/GSoft/blob/master/documents/parts-list.md)
 * UPDATE: we have the parts for now
 
