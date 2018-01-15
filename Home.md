@@ -4,7 +4,10 @@ Welcome to the GSoft wiki!
 
 > **please make sure to fill in your progress regularly**
 
-**Group Supervisor meeting: every Friday 14:00-15:00 , starting from 19/01/18, at Room 11, 25 St James**
+## Group Supervisor meeting: 
+* every Friday 14:00-15:00 
+* starting from 19/01/18
+* at Room 11, 25 St James
 
 * [Progress Tracking Form](https://docs.google.com/spreadsheets/d/1bZfWHOaO0iySMuEhmCY6ehWJjtPB41waFdp_cGLxu9o/edit#gid=897286464)
 * [Progress Gantt Chart](https://docs.google.com/spreadsheets/d/1bZfWHOaO0iySMuEhmCY6ehWJjtPB41waFdp_cGLxu9o/edit#gid=1228311944)
