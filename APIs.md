@@ -1,3 +1,6 @@
+## API [WIP]: https://ilost1.docs.apiary.io/#
+
+-------
 ## Hologram API key
 
 > There is no cost to send SMS messages to Hologram devices via API.
@@ -12,5 +15,3 @@
 > API is being developed here before being pushed to main repo
 
 https://github.com/GSoft-Goldsmiths/iLost-Back-end-Alpha-stage
-
-[WIP]
