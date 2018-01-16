@@ -7,4 +7,10 @@
 
 -------
 
+## Back-end repo (alpha)
+
+> API is being developed here before being pushed to main repo
+
+https://github.com/GSoft-Goldsmiths/iLost-Back-end-Alpha-stage
+
 [WIP]
