@@ -1,4 +1,4 @@
-# Use Cases
+# Index
 
 ## Use Case Actors
 
@@ -20,6 +20,8 @@ Use Case ID| Use Case Name | Primary Actor | Description
 4 |Send position data | Tracker | Tracker sends position data.
 5 |Register account | User | User register a new account in App.
 6 | Login account | User | User login to account in App
+
+# Use cases
 
 ## Use case 1: Log trackers
 
