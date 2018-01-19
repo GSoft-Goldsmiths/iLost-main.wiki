@@ -1,3 +1,8 @@
+### Supervised Meeting - 19/01/2018
+
+* Break down the use cases to `backlogs` and `acceptance criteria`.
+* Set weekly maximum working hours.
+
 ### Supervised Meeting - 7/12/2017
 
 * Walked through the proposal requirements.
