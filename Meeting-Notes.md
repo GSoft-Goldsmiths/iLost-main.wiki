@@ -1,5 +1,6 @@
 ### Supervised Meeting - 19/01/2018
 
+* Attendants: Hussein, Thairan, Mifaud, Jheng-Hao.
 * Break down the use cases to `backlogs` and `acceptance criteria`.
 * Set weekly maximum working hours.
 
