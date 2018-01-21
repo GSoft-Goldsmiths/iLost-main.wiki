@@ -1,3 +1,6 @@
+## Example Swift script
+
+---------
 ## API [WIP]: https://ilost1.docs.apiary.io/#
 
 -------
