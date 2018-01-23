@@ -1,8 +1,19 @@
+### Lab Meeting - 23/01/2018
+
+* Attendants: 
+* note here...
+
 ### Supervised Meeting - 19/01/2018
 
 * Attendants: Hussein, Thairan, Mifaud, Jheng-Hao.
 * Break down the use cases to `backlogs` and `acceptance criteria`.
 * Set weekly maximum working hours.
+
+### Lab Meeting - 16/01/2018
+
+* Attendants: All
+* Revised and catch the current developing process.
+* Divide group into three teams: backend, iOS and Android team.
 
 ### Supervised Meeting - 7/12/2017
 
