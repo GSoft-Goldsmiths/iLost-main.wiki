@@ -9,7 +9,7 @@
   * Thursday: 11:00 - 13:00
   * Friday: 17:00 - 19:00
 * Document any **significant change of our plan** whenever possible to keep everyone updated and on the same page.
-* The team should be separated into: 
+* The team should be separated into (to be confirmed if we're doing this or not) 
   * Hardware: anything related to the physical Tracker.
   * Web Back-end: web server and the database.
   * Web Front-end: the web app fron-end.
