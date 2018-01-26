@@ -1,3 +1,22 @@
+### Supervised Meeting - 26/01/2018
+
+* Attendants: Hussein, Dylan, Mariano, Jheng-Hao.
+* Daily Sprint: daily meeting and/or working together for 2 hours per day during weekdays is encouraged.
+* Tim can help booking us a room every weekdays after 5 pm.
+* Current possible time slots for working together:
+  * Tuesday: 17:00 - 19:00 
+  * Wednesday: 14:00 - 16:00
+  * Thursday: 11:00 - 13:00
+  * Friday: 17:00 - 19:00
+* Document any **significant change of our plan** whenever possible to keep everyone updated and on the same page.
+* The team should be separated into: 
+  * Hardware: anything related to the physical Tracker.
+  * Web Back-end: web server and the database.
+  * Web Front-end: the web app fron-end.
+  * Android app: the android app.
+  * iOS app: the iOS app.
+
+
 ### Lab Meeting - 23/01/2018
 
 * Attendants: 
