@@ -1,6 +1,7 @@
 ### Supervised Meeting - 26/01/2018
 
 * Attendants: Hussein, Dylan, Mariano, Jheng-Hao.
+* We Can't get a high scores by keeping doing things in this pace.  
 * Daily Sprint: daily meeting and/or working together for 2 hours per day during weekdays is encouraged.
 * Tim can help booking us a room every weekdays after 5 pm.
 * Current possible time slots for working together:
