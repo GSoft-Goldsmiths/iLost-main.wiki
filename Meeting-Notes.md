@@ -1,3 +1,9 @@
+### Supervised Meeting - 02/02/2018
+
+* Attendants: Hussein, Dylan, Mariano, Jheng-Hao, Thairan, Mifaud.
+* Add a turning off tracker use case.
+* Everyone has their own log book 
+
 ### Supervised Meeting - 26/01/2018
 
 * Attendants: Hussein, Dylan, Mariano, Jheng-Hao.
