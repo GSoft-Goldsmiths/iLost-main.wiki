@@ -2,7 +2,7 @@
 
 * Attendants: Hussein, Dylan, Mariano, Jheng-Hao, Thairan, Mifaud.
 * Add a turning off tracker use case.
-* Everyone has their own log book 
+* Everyone should have their own log book 
 
 ### Supervised Meeting - 26/01/2018
 
