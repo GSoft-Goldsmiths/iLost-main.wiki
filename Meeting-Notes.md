@@ -3,6 +3,7 @@
 * Attendants: Hussein, Mariano, Jheng-Hao, Thairan, Mifaud.
 * About time to start the report.
 * Divide the report into several chapters and ready to be assigned.
+* Need to setup testing framework.
 
 ### Supervised Meeting - 02/02/2018
 
