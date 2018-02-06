@@ -1,3 +1,7 @@
+# API: https://ilost1.docs.apiary.io/#
+
+-------
+
 ## Example Swift script
 
 ``import Foundation``
@@ -26,9 +30,7 @@
 
 
 ---------
-## API [WIP]: https://ilost1.docs.apiary.io/#
 
--------
 ## Hologram API key
 
 > There is no cost to send SMS messages to Hologram devices via API.
