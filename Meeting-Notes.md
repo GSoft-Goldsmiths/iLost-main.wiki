@@ -1,3 +1,9 @@
+### Lab Meeting - 06/02/2018
+
+* Attendants: Hussein, Mariano, Jheng-Hao, Thairan, Mifaud.
+* About time to start the report.
+* Divide the report into several chapters and ready to be assigned.
+
 ### Supervised Meeting - 02/02/2018
 
 * Attendants: Hussein, Dylan, Mariano, Jheng-Hao, Thairan, Mifaud.
