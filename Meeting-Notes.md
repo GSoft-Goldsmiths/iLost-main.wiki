@@ -1,6 +1,6 @@
 ### Supervised Meeting - 09/02/2018
 
-* Attendants: Jheng-Hao, Thairan.
+* Attendants: Hussein, Jheng-Hao, Thairan.
 * Proposal Revise: 
   * Concept: should be more generous.
   * Tell exactly reader to read appendix 
