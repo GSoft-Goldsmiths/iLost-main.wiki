@@ -1,3 +1,16 @@
+### Supervised Meeting - 09/02/2018
+
+* Attendants: Jheng-Hao, Thairan.
+* Proposal Revise: 
+  * Concept: should be more generous.
+  * Tell exactly reader to read appendix 
+  * Too much informal words and informal writing style.
+  * Functional requirement is not quite enough and should be more detail, such as *user can login with password*.
+  * Use cases should contain *exceptions* and contain *extreme user cases* (such as with bad WIFI signals?).
+* Use meeting and sprints to count the contributions.
+
+  
+
 ### Lab Meeting - 06/02/2018
 
 * Attendants: Hussein, Mariano, Jheng-Hao, Thairan, Mifaud.
