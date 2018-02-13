@@ -1,3 +1,8 @@
+### Amazon web services account:
+
+* please contact Hussein
+
+
 ### Gsoft Outlook account:
 
 * email: gsoft_goldsmiths@outlook.com
