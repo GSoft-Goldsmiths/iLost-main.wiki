@@ -1,3 +1,9 @@
+### Supervised Meeting - 09/03/2018
+
+* Attendants: Hussein, Jheng-Hao, Thairan, Mifaud, Dylan.
+* Add the notification feature testing.
+* Explain why we haven't finished the integrate the app with the tracker in the report.
+
 ### Supervised Meeting - 09/02/2018
 
 * Attendants: Hussein, Jheng-Hao, Thairan.
@@ -8,8 +14,6 @@
   * Functional requirement is not quite enough and should be more detail, such as *user can login with password*.
   * Use cases should contain *exceptions* and contain *extreme user cases* (such as with bad WIFI signals?).
 * Use meeting and sprints to count the contributions.
-
-  
 
 ### Lab Meeting - 06/02/2018
 
