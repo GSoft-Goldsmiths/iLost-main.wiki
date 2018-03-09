@@ -1,6 +1,7 @@
 ### Supervised Meeting - 09/03/2018
 
 * Attendants: Hussein, Jheng-Hao, Thairan, Mifaud, Dylan.
+* Go thought the presentation slides and iOS app.
 * Add the notification feature testing.
 * Explain why we haven't finished the integrate the app with the tracker in the report.
 
