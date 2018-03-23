@@ -1,5 +1,11 @@
 ### Supervised Meeting - 09/03/2018
 
+* Attendants: Hussein, Jheng-Hao
+* Use cases should be more measurable.
+* Conduct all the tests, it doesn't matter whether the tests are passed or fail.
+
+### Supervised Meeting - 09/03/2018
+
 * Attendants: Hussein, Jheng-Hao, Thairan, Mifaud, Dylan.
 * Go thought the presentation slides and iOS app.
 * Add the notification feature testing.
